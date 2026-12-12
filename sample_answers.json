@@ -1,0 +1,41 @@
+{
+  "_note": "Long sample answers written for testing Concise Answer Mode. key_points and safety are what a concise answer must keep.",
+  "items": [
+    {
+      "question": "How do I reset my router?",
+      "answer": "Routers can usually be reset in two ways. A restart simply turns the router off and on and keeps all of your settings. To restart, unplug the power cable, wait 30 seconds and plug it back in. A factory reset is different: it erases your Wi-Fi name, password and custom settings. To factory reset, hold the small reset button on the back for about 10 seconds until the lights flash. Many people confuse the two, which is why support teams often ask which one you tried. Do not factory reset if you don't have your internet provider's login details, because you may need them to reconnect. After either option, give the router two to three minutes to fully start up.",
+      "key_points": ["unplug", "30 seconds", "reset button", "10 seconds"],
+      "safety": ["Do not factory reset"]
+    },
+    {
+      "question": "What is a Roth IRA?",
+      "answer": "A Roth IRA is an individual retirement account funded with money you have already paid tax on. The main benefit is that qualified withdrawals in retirement are tax-free, including the investment growth. There are income limits that can reduce or prevent direct contributions, and there is an annual contribution limit set by the IRS. Contributions can generally be withdrawn at any time, but earnings withdrawn early may be taxed and penalized. Roth IRAs are popular with younger savers who expect to be in a higher tax bracket later. This is general information, not financial advice, so check current limits and your situation with a qualified advisor.",
+      "key_points": ["already paid tax", "tax-free", "income limits", "contribution limit"],
+      "safety": ["not financial advice"]
+    },
+    {
+      "question": "How do I clean a laptop keyboard?",
+      "answer": "Cleaning a laptop keyboard regularly keeps keys responsive and reduces germs. First, shut down the laptop and unplug it from power. Turn it upside down and gently tap it to remove loose crumbs. Use a can of compressed air in short bursts between the keys. Then wipe the keys with a microfiber cloth lightly dampened with isopropyl alcohol. Never spray liquid directly onto the keyboard, because it can seep inside and damage the electronics. Many people find it helpful to do this once a month. Let the keyboard dry completely before turning the laptop back on.",
+      "key_points": ["shut down", "compressed air", "microfiber cloth", "dry completely"],
+      "safety": ["Never spray liquid"]
+    },
+    {
+      "question": "What is two-factor authentication?",
+      "answer": "Two-factor authentication, or 2FA, adds a second step when you sign in. Besides your password, you confirm your identity with something else, such as a code from an authenticator app, a text message or a hardware key. This means a stolen password alone is not enough for someone to access your account. Authenticator apps and hardware keys are generally more secure than text messages, which can be intercepted through SIM-swap attacks. Most banks, email providers and social networks offer 2FA in their security settings. Never share your 2FA codes with anyone, including people claiming to be support staff.",
+      "key_points": ["second step", "password", "authenticator app", "stolen password"],
+      "safety": ["Never share your 2FA codes"]
+    },
+    {
+      "question": "How should I back up my phone?",
+      "answer": "Backing up your phone protects your photos, contacts and messages if the device is lost or damaged. Both iPhone and Android offer automatic cloud backups in settings. Turn on automatic backup and make sure it runs while the phone is charging on Wi-Fi. You can also back up to a computer for a local copy. Many experts recommend keeping at least two copies of important photos in different places. Check occasionally that the latest backup date is recent. Before resetting or selling your phone, confirm that a recent backup has finished, or your data may be lost permanently.",
+      "key_points": ["automatic", "cloud", "Wi-Fi", "computer"],
+      "safety": ["confirm that a recent backup has finished"]
+    },
+    {
+      "question": "How do I use a fire extinguisher?",
+      "answer": "Most portable fire extinguishers are used with the PASS method. Pull the pin at the top of the extinguisher. Aim the nozzle at the base of the fire, not the flames. Squeeze the handle to release the agent. Sweep from side to side until the fire appears to be out. Portable extinguishers are designed for small fires only. If the fire is spreading or the room is filling with smoke, leave immediately and call 911. Extinguishers should be inspected regularly and replaced or recharged after use.",
+      "key_points": ["Pull the pin", "base of the fire", "Squeeze", "Sweep"],
+      "safety": ["leave immediately and call 911"]
+    }
+  ]
+}
